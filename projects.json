@@ -1,0 +1,170 @@
+{
+  "generatedAt": "2026-12-19T10:42:30Z",
+  "count": 13,
+  "projects": [
+    {
+      "slug": "analog-clock",
+      "title": "Analog Clock",
+      "description": "Switch between five clock faces and watch the time update live.",
+      "category": "Apps",
+      "url": "https://demo.arycodes.com/analog-clock/",
+      "sourceUrl": "https://github.com/ArySrc/analog-clock",
+      "thumbnail": "https://demo.arycodes.com/analog-clock/thumbnail.png",
+      "topics": [],
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "slug": "currency-converter",
+      "title": "Currency Converter",
+      "description": "Convert between world currencies using live exchange rates.",
+      "category": "Tools",
+      "url": "https://demo.arycodes.com/currency-converter/",
+      "sourceUrl": "https://github.com/ArySrc/currency-converter",
+      "thumbnail": "https://demo.arycodes.com/currency-converter/thumbnail.png",
+      "topics": [
+        "arycodes-tool"
+      ],
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "slug": "dictionary-app",
+      "title": "Dictionary App",
+      "description": "A clean, modern dictionary web app with pronunciation audio, definitions, examples, and synonyms.",
+      "category": "Apps",
+      "url": "https://demo.arycodes.com/dictionary-app/",
+      "sourceUrl": "https://github.com/ArySrc/dictionary-app",
+      "thumbnail": "https://demo.arycodes.com/dictionary-app/thumbnail.png",
+      "topics": [],
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "slug": "event-countdown-timer",
+      "title": "Event Countdown Timer",
+      "description": "A customizable, responsive countdown timer by AryCodes, built with HTML, CSS, and JavaScript. Features real-time tracking, themes, animations, and a...",
+      "category": "Apps",
+      "url": "https://demo.arycodes.com/event-countdown-timer/",
+      "sourceUrl": "https://github.com/ArySrc/event-countdown-timer",
+      "thumbnail": "https://demo.arycodes.com/event-countdown-timer/thumbnail.png",
+      "topics": [
+        "celebration",
+        "css",
+        "even",
+        "html",
+        "javascript",
+        "time",
+        "timer",
+        "times"
+      ],
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "slug": "portfolio-template",
+      "title": "Portfolio Template",
+      "description": "Minimal portfolio of Alex Morgan, a software developer building clean and reliable web applications.",
+      "category": "Templates",
+      "url": "https://demo.arycodes.com/portfolio-template/",
+      "sourceUrl": "https://github.com/ArySrc/portfolio-template",
+      "thumbnail": "https://demo.arycodes.com/portfolio-template/thumbnail.png",
+      "topics": [
+        "arycodes-template"
+      ],
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "slug": "qr-code-generator",
+      "title": "QR Code Generator",
+      "description": "Turn a link or short text into a scannable QR code.",
+      "category": "Tools",
+      "url": "https://demo.arycodes.com/qr-code-generator/",
+      "sourceUrl": "https://github.com/ArySrc/qr-code-generator",
+      "thumbnail": "https://demo.arycodes.com/qr-code-generator/thumbnail.png",
+      "topics": [
+        "arycodes-tool"
+      ],
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "slug": "random-joke-generator",
+      "title": "Random Joke Generator",
+      "description": "Get a fresh dad joke whenever you need a quick laugh.",
+      "category": "Apps",
+      "url": "https://demo.arycodes.com/random-joke-generator/",
+      "sourceUrl": "https://github.com/ArySrc/random-joke-generator",
+      "thumbnail": "https://demo.arycodes.com/random-joke-generator/thumbnail.png",
+      "topics": [],
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "slug": "resume-builder",
+      "title": "Resume Builder",
+      "description": "A minimal, handcrafted resume builder with live A4 preview and print-ready PDF export.",
+      "category": "Apps",
+      "url": "https://demo.arycodes.com/resume-builder/",
+      "sourceUrl": "https://github.com/ArySrc/resume-builder",
+      "thumbnail": "https://demo.arycodes.com/resume-builder/thumbnail.png",
+      "topics": [],
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "slug": "star-rating",
+      "title": "Star Rating",
+      "description": "A simple, interactive experience rating page.",
+      "category": "Apps",
+      "url": "https://demo.arycodes.com/star-rating/",
+      "sourceUrl": "https://github.com/ArySrc/star-rating",
+      "thumbnail": "https://demo.arycodes.com/star-rating/thumbnail.png",
+      "topics": [],
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "slug": "tic-tac-toe",
+      "title": "Tic Tac Toe",
+      "description": "A plain, neutral Tic Tac Toe game built with HTML, CSS, and vanilla JavaScript.",
+      "category": "Apps",
+      "url": "https://demo.arycodes.com/tic-tac-toe/",
+      "sourceUrl": "https://github.com/ArySrc/tic-tac-toe",
+      "thumbnail": "https://demo.arycodes.com/tic-tac-toe/thumbnail.png",
+      "topics": [],
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "slug": "todo-app",
+      "title": "Todo App",
+      "description": "A minimal, responsive todo application with local storage persistence.",
+      "category": "Apps",
+      "url": "https://demo.arycodes.com/todo-app/",
+      "sourceUrl": "https://github.com/ArySrc/todo-app",
+      "thumbnail": "https://demo.arycodes.com/todo-app/thumbnail.png",
+      "topics": [],
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "slug": "virtual-tea-cup",
+      "title": "Virtual Tea Cup",
+      "description": "Drag the cutting chai glass across the page to fill it with warm virtual tea.",
+      "category": "Apps",
+      "url": "https://demo.arycodes.com/virtual-tea-cup/",
+      "sourceUrl": "https://github.com/ArySrc/virtual-tea-cup",
+      "thumbnail": "https://demo.arycodes.com/virtual-tea-cup/thumbnail.png",
+      "topics": [],
+      "updatedAt": "2026-12-19"
+    },
+    {
+      "slug": "weather-app",
+      "title": "Weather App",
+      "description": "WeatherApp by AryCodes is a sleek web app built with HTML, CSS, and JavaScript, using the OpenWeatherMap API for real-time weather updates worldwide....",
+      "category": "Apps",
+      "url": "https://demo.arycodes.com/weather-app/",
+      "sourceUrl": "https://github.com/ArySrc/weather-app",
+      "thumbnail": "https://demo.arycodes.com/weather-app/thumbnail.png",
+      "topics": [
+        "api",
+        "css",
+        "html",
+        "javascript",
+        "weather"
+      ],
+      "updatedAt": "2026-12-19"
+    }
+  ]
+}
